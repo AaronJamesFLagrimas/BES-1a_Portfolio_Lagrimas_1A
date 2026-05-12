@@ -1,7 +1,12 @@
+#DUNGEONS AND DRAGONS CHARACTER SHEET
+#PORTFOLIO 1
+
 print("=" * 55)
 print("         DUNGEONS AND DRAGONS CHARACTER SHEET")
 print("=" * 55)
+print()
 
+#---String inputs--
 character_name = input("Enter your character's name: ")
 player_name = input("Enter your name: ")
 char_class = input("Enter your character's class and level: ")
@@ -9,6 +14,7 @@ race = input("Enter your character's race: ")
 background = input("Enter your character's background: ")
 alignment = input("Enter your character's alignment: ")
 
+#---Integer inputs---
 experience = int(input("Experience points: "))
 armor_class = int(input("Armor class: "))
 initiative = int(input("Initiative: "))
@@ -17,6 +23,7 @@ hit_points = int(input("Hit points: "))
 current_hp = int(input("Current hit points: "))
 temp_hp = int(input("Temporary HP: "))
 
+#---Float inputs---
 Strength = float(input("Strength Score: "))
 Dexterity = float(input("Dexterity Score: "))
 Constitution = float(input("Constitution Score: "))
@@ -24,6 +31,7 @@ Intelligence = float(input("Intelligence Score: "))
 Wisdom = float(input("Wisdom Score: "))
 Charisma = float(input("Charisma Score: "))
 
+#---Calculations---
 str_modifier = (Strength - 10) // 2
 dex_modifier = (Dexterity - 10) // 2    
 con_modifier = (Constitution - 10) // 2
@@ -33,6 +41,7 @@ cha_modifier = (Charisma - 10) // 2
 passive_wisdom = 10 + wis_modifier
 hp_remaining = current_hp + temp_hp
 
+#---Display character sheet---
 print()
 print("=" * 55)
 print(f"Character Name: {character_name}") 
@@ -64,6 +73,7 @@ print("-" * 55)
 print(f"Passive Wisdom (Perception): {passive_wisdom}")
 print("=" * 55)
 
+#---Summary/Conclusion---
 print("Adventurer's log:")
 print(f"  A {race} {char_class} with a {background} background,")
 print(f"  aligned as {alignment} with {experience} XP.")
